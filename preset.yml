@@ -1,0 +1,2 @@
+name: AICC Main Brain
+description: Public orchestration preset for a main brain that delegates execution through a gated root session and applies reusable AI-LAW rules.
