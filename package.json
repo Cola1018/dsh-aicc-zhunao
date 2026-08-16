@@ -1,0 +1,39 @@
+{
+  "name": "@cola1018/dsh-aicc-zhunao",
+  "version": "0.1.0",
+  "description": "A public DeepSeek Harness preset for main-brain orchestration, execution gating, and reusable AI-LAW rules.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "agent-preset",
+    "orchestration"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cola1018/dsh-aicc-zhunao.git"
+  },
+  "homepage": "https://github.com/Cola1018/dsh-aicc-zhunao#readme",
+  "bugs": {
+    "url": "https://github.com/Cola1018/dsh-aicc-zhunao/issues"
+  },
+  "files": [
+    "preset.yml",
+    "agent.cordis.yml",
+    "main-brain-gate.js",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./agent.cordis.yml"
+    }
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
