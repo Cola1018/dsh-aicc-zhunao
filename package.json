@@ -1,6 +1,6 @@
 {
-  "name": "@cola1018/dsh-aicc-zhunao",
-  "version": "0.1.1",
+  "name": "dsh-aicc-zhunao",
+  "version": "0.1.0",
   "description": "A public DeepSeek Harness preset for main-brain orchestration, execution gating, and reusable AI-LAW rules.",
   "license": "MIT",
   "type": "module",
