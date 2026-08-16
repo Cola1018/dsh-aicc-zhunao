@@ -25,7 +25,9 @@
     "main-brain-gate.js",
     "skills",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md"
   ],
   "dsh": {
     "bundle": {
